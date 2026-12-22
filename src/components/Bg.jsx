@@ -1,0 +1,3 @@
+export default function Bg() {
+  return <div className="bg" aria-hidden="true"><i /><i /><i /></div>;
+}
